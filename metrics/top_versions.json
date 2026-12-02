@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T16:03:34.431Z",
+  "generated_at": "2026-12-02T21:36:57.090Z",
   "top": [
     {
       "tag": "1.1.0",
       "name": "resilient api update",
       "prerelease": false,
       "published_at": "2025-09-03T15:08:17Z",
-      "downloads": 5,
+      "downloads": 6,
       "assets": [
         {
           "name": "apanova_ro-1.1.0.zip",
@@ -20,7 +20,7 @@
         },
         {
           "name": "apanova_ro.zip",
-          "download_count": 5,
+          "download_count": 6,
           "browser_download_url": "https://github.com/boogytotyo/apanova_ro/releases/download/1.1.0/apanova_ro.zip"
         }
       ]
